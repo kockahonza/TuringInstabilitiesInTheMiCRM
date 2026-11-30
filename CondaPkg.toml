@@ -1,0 +1,7 @@
+[deps]
+cvxpy = ""
+numpy = ""
+scikit-optimize = ""
+
+[pip.deps]
+noisyopt = ""
