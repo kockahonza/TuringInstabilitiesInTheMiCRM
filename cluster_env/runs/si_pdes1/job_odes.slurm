@@ -4,4 +4,4 @@
 #SBATCH --cpus-per-task=40
 #SBATCH --mem=90G
 
-time julia -t $SLURM_CPUS_PER_TASK --project -L base.jl -e 'solve_many_odes()'
+time julia -t $SLURM_CPUS_PER_TASK --project -L base.jl -e 'solve_many_si_odes()'
